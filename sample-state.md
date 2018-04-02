@@ -49,7 +49,7 @@
     tags: {
       1: {
         id: 1,
-        tag: "app"
+        name: "app"
       }
     },
   },
