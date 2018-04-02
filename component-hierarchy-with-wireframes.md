@@ -16,6 +16,7 @@ The component hierarchy below includes all the views and the components of each 
       + State: `session`
 
 Before sign in (splash page):
+
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/1.splash.png)
 
 **Note:** All other components are rendered inside of `MainPage` after sign in.
@@ -29,6 +30,7 @@ Before sign in (splash page):
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/3.signin.png)
 
 ## Dashboard
+
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/4.dashboard.png)
 
 ### Sidebar
@@ -49,8 +51,11 @@ When "All" is selected, show all lists.
 
 ### Task Show
 + `TaskDetailContainer` + `Task Detail`
+
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/5.taskdetail.png)
 
 ### List Form
++ `ListFormContainer` + `ListForm`
+
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/6.listform.png)
 
