@@ -4,8 +4,9 @@ Welcome to the CrossOff wiki!
 
 [CrossOff heroku]() (this link doesn't work yet)
 
-+ [MVP list](mvp-list)
+
 + [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
++ [MVP list](mvp-list)
++ [Routes](routes)
 + [Sample State](sample-state)
 + [Schema](schema)
-+ [Routes](routes)
