@@ -26,3 +26,8 @@ Before sign in (splash page):
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/2.signup.png)
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/3.signin.png)
 
+## Sidebar
++ `Sidebar`
+  + Components:
+    + `UserProfileContainer` + `UserProfile`
+      + State: `user`
