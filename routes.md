@@ -22,7 +22,7 @@
 * `POST` `/api/session` - sign in
 * `DELETE` `/api/session` - sign out
 
-### decks
+### lists
 
 * `GET /api/lists` - returns relevant lists (filtered by data/params)
 * `GET /api/lists/:list_id` - returns a list
@@ -30,7 +30,7 @@
 * `PATCH /api/lists/:list_id` - edit a list
 * `DELETE /api/lists/:list_id` - remove a list
 
-### lists
+### tasks
 
 * `GET /api/lists/:list_id/tasks` - returns relevant tasks of a list (filtered by data/params)
 * `POST /api/lists/:list_id/tasks` - creates a new task under the current list
