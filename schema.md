@@ -57,7 +57,7 @@
 
 + index on `name`
 
-### `add_tags` 
+## `add_tags` 
 `add_tags` is a joins table between `tasks` and `tags`. A task can have many tags.
 
 | column name  | data type | details                        |
