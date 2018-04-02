@@ -12,13 +12,8 @@ CrossOff, a TickTick clone, is a full-stack web application that helps users cre
 - Users can edit a task.
 - Users can delete a task.
 - Users can cross off a task when completed.
+- Users can add tags to a task.
 ### 6. Search
 - Users can search tasks with keywords.
 ### 7. Task detail
 - Users can click a task title to add a description.
-
-Bonus:
-8. Tags
-- Users can add tags to tasks
-9. Summary
-- Generate a summary report that visualizes user behavior. 
