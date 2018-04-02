@@ -20,8 +20,6 @@
         id: 1,
         name: "Homework",
         user_id: 1,
-        tags_ids: [1],
-        card_ids: [1, 2]
       }
     },
     tasks: {
