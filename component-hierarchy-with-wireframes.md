@@ -28,23 +28,29 @@ Before sign in (splash page):
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/2.signup.png)
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/3.signin.png)
 
-## Sidebar
+## Dashboard
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/4.dashboard.png)
+
+### Sidebar
 + `Sidebar`
   + Components:
     + `UserProfileContainer` + `UserProfile`
-      + State: `session.currentUser`
     + `ListContainer` + `List`
-      + State: `lists`
 
-## ListShow
+### List Show
 The current list is the list selected from the sidebar.
 When a list is selected, show that list and the tasks under that list.
 When "All" is selected, show all lists.
 
-+ `ListIndexContainer`
++ `ListIndexContainer` + `ListIndex`
   + Components:
     + `ListIndexItemContainer` + `ListIndexItem`
       + `TaskIndexItemContainer` + `TaskIndexItem`
 
-## TaskShow
-+ `TaskDetailContainer`
+### Task Show
++ `TaskDetailContainer` + `Task Detail`
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/5.taskdetail.png)
+
+### List Form
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/6.listform.png)
+
