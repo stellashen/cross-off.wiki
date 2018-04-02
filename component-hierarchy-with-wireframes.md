@@ -1,5 +1,7 @@
 # React Component Hierarchy with Wireframes
 
+The component hierarchy below includes all the views and the components of each view. Any component ending in `Container` will `connect` its nested component to the Redux store.
+
 ## Functional Component Hierarchy
 + `Root`
   + `App`
@@ -30,4 +32,19 @@ Before sign in (splash page):
 + `Sidebar`
   + Components:
     + `UserProfileContainer` + `UserProfile`
-      + State: `user`
+      + State: `session.currentUser`
+    + `ListContainer` + `List`
+      + State: `lists`
+
+## ListShow
+The current list is the list selected from the sidebar.
+When a list is selected, show that list and the tasks under that list.
+When "All" is selected, show all lists.
+
++ `ListIndexContainer`
+  + Components:
+    + `ListIndexItemContainer` + `ListIndexItem`
+      + `TaskIndexItemContainer` + `TaskIndexItem`
+
+## TaskShow
++ `TaskDetailContainer`
