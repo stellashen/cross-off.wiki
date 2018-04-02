@@ -41,7 +41,7 @@ Before sign in (splash page):
 
 ### List Show
 The current list is the list selected from the sidebar.
-When a list is selected, show that list and the tasks under that list.
+When a list is selected, show that list and the tasks in that list.
 When "All" is selected, show all lists.
 
 + `ListIndexContainer` + `ListIndex`
@@ -59,3 +59,8 @@ When "All" is selected, show all lists.
 
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/6.listform.png)
 
+### Tasks Search
++ `SearchBar`
+  + Components:
+    + `TaskIndexItemContainer` + `TaskIndexItem`
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/7.search.png)
