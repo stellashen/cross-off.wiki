@@ -6,20 +6,20 @@
         id: 1,
         username: "big_cat",
         email: "user1@gmail.com",
-        img_url: "https://pixabay.com/photo-3040797/"
+        imgUrl: "https://pixabay.com/photo-3040797/"
       },
       2: {
         id: 2,
         username: "kitty",
         email: "user2@gmail.com",
-        img_url: "https://pixabay.com/photo-2641211/"
+        imgUrl: "https://pixabay.com/photo-2641211/"
       }
     }
     lists: {
       1: {
         id: 1,
         name: "Homework",
-        user_id: 1,
+        userId: 1,
       }
     },
     tasks: {
@@ -28,22 +28,22 @@
         title: "Finish proposal",
         completed: false,
         description: null,
-        due_date: null,
+        dueDate: null,
         priority: null,
-        contain_checklist: false,
-        user_id: 1,
-        list_id: 1,
+        containChecklist: false,
+        userId: 1,
+        listId: 1,
          },
       2: {
         id: 2,
         title: "Review a06",
         completed: false,
         description: null,
-        due_date: null,
+        dueDate: null,
         priority: null,
-        contain_checklist: false,
-        user_id: 1,
-        list_id: 1,
+        containChecklist: false,
+        userId: 1,
+        listId: 1,
          }
     },
     tags: {
@@ -60,7 +60,7 @@
     currentUser: {
       id: 1,
       email: "user1@gmail.com",
-      img_url: "https://pixabay.com/en/lion-predator-dangerous-mane-cat-3040797/"
+      imgUrl: "https://pixabay.com/en/lion-predator-dangerous-mane-cat-3040797/"
     }
   },
   errors: {
