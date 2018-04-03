@@ -45,12 +45,19 @@
     tags: {
       1: {
         id: 1,
-        name: "app"
+        name: "app",
       }
     },
+    add_tags: {
+      1: {
+        id: 1,
+        task_id: 1,
+        tag_id: 1,
+      }
+    }
   },
   ui: {
-    loading: true/false
+    loading: false
   },
   session: {
     currentUser: {
