@@ -29,8 +29,6 @@
         completed: false,
         description: null,
         dueDate: null,
-        priority: null,
-        containChecklist: false,
         userId: 1,
         listId: 1,
          },
@@ -40,8 +38,6 @@
         completed: false,
         description: null,
         dueDate: null,
-        priority: null,
-        containChecklist: false,
         userId: 1,
         listId: 1,
          }

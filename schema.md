@@ -15,7 +15,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + username is optional
-  
+
 ## `lists`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -27,7 +27,7 @@
 
 + `user_id` references `users`
 + index on `user_id`
-  
+
 ## `tasks`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -36,8 +36,6 @@
 | `completed`              | boolean   | not null         |
 | `description`              | string   |          |
 | `due_date`              | datetime  |        |
-| `priority`              | integer  |        |
-| `contain_checklist`              | boolean  |  not null      |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `list_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
@@ -57,7 +55,7 @@
 
 + index on `name`
 
-## `add_tags` 
+## `add_tags`
 `add_tags` is a joins table between `tasks` and `tags`. A task can have many tags.
 
 | column name  | data type | details                        |
