@@ -64,3 +64,9 @@ When "All" is selected, show all lists.
   + Components:
     + `TaskIndexItemContainer` + `TaskIndexItem`
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/7.search.png)
+
+### Note
+The following functionalities are not included in MVPs and will not be implemented before finishing all MVPs.
+- Today/Next 7 days/Inbox.
+- PriorityButton.
+- Checklist inside task detail.
