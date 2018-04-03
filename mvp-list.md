@@ -30,7 +30,7 @@ CrossOff, a TickTick clone, is a full-stack web application that helps users cre
 - Seeded with info to demonstrate this feature
 ### 6. Tags (1 day)
 - Users can add tags to a task
-- All tags are listed by clicking "tags" on the sidebar
+- All tags are listed by clicking "tags" on the sidebar (only show tags for uncompleted tasks)
 - On the sidebar, users can click a tag to view all the tasks with this tag
 - Adequate styling
 - Smooth, bug-free navigation
@@ -42,11 +42,15 @@ CrossOff, a TickTick clone, is a full-stack web application that helps users cre
 - Seeded with info to demonstrate this feature
 
 ## Bonus
-### 8. Order tasks
+### 8. Responsive design
+- for readability on mobile screen
+### 9. Order tasks
 - Order tasks by due date
 - Order no date tasks by time updated automatically
-### 9. Add checklist to task description
+### 10. Language option
+- Use a dropdown menu on the splash page to select between English and Chinese versions.
+### 11. Add checklist to task description
 - Task is marked as completed when all checkboxes inside are checked
 - If a task has a checklist inside, it has a checklist icon (instead of a checkbox) before its title
-### 10. Set priority
+### 12. Set priority
 - Users can set priority of the tasks: 4 levels from 0 to 4. The checkbox of a task with a priority level will be given the corresponding color (e.g. red for highest priority).
