@@ -44,13 +44,15 @@ CrossOff, a TickTick clone, is a full-stack web application that helps users cre
 ## Bonus
 ### 8. Responsive design
 - for readability on mobile screen
-### 9. Order tasks
-- Order tasks by due date
+### 9. Hide completed
+- Allow users to use a toggle button to choose whether to hide completed tasks
+### 10. Set priority
+- Users can set priority of the tasks: 4 levels from 0 to 4. The checkbox of a task with a priority level will be given the corresponding color (e.g. red for highest priority).
+### 11. Order tasks
+- User dropdown menu to select: order tasks by due date or list or priority
 - Order no date tasks by time updated automatically
-### 10. Language option
+### 12. Language option
 - Use a dropdown menu on the splash page to select between English and Chinese versions.
-### 11. Add checklist to task description
+### 13. Add checklist to task description
 - Task is marked as completed when all checkboxes inside are checked
 - If a task has a checklist inside, it has a checklist icon (instead of a checkbox) before its title
-### 12. Set priority
-- Users can set priority of the tasks: 4 levels from 0 to 4. The checkbox of a task with a priority level will be given the corresponding color (e.g. red for highest priority).
