@@ -10,6 +10,7 @@
 * `/lists/new` - create new list
 * `/lists/:listId` - show the current list and tasks
 * `/lists/:listId/:taskId` - show the details of the selected task
+* `/tags/:tagId` - show the tasks with this tag
 * `/s` - search a task
 
 ## API Endpoints
