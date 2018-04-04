@@ -31,7 +31,7 @@ Before sign in (splash page):
 
 ## Dashboard
 
-![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/4.dashboard.png)
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/updated_v2/4.png)
 
 ### Sidebar
 + `Sidebar`
@@ -52,18 +52,18 @@ When "All" is selected, show all lists.
 ### Task Show
 + `TaskDetailContainer` + `Task Detail`
 
-![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/5.taskdetail.png)
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/updated_v2/5.png)
 
 ### List Form
 + `ListFormContainer` + `ListForm`
 
-![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/6.listform.png)
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/updated_v2/6.png)
 
 ### Tasks Search
 + `SearchBar`
   + Components:
     + `TaskIndexItemContainer` + `TaskIndexItem`
-![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/7.search.png)
+![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/updated_v2/7.png)
 
 ### Note
 The following functionalities are not included in MVPs and will not be implemented before finishing all MVPs.
