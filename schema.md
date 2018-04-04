@@ -15,6 +15,8 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + username is optional
+  + if the user didn't enter anything for username, username will be set to the email
++ if a user doesn't upload an avatar image, a default image will be used for `img_url`
 
 ## `lists`
 | column name          | data type | details                        |
@@ -34,6 +36,7 @@
 | `id`              | integer   | not null, primary key          |
 | `title`              | string   | not null         |
 | `completed`              | boolean   | not null         |
+| `trash`              | boolean   | not null         |
 | `description`              | string   |          |
 | `due_date`              | datetime  |        |
 | `user_id`         | integer   | not null, indexed, foreign key |
@@ -44,6 +47,7 @@
 + `user_id` references `users`  
 + `list_id` references `lists`
 + index on `[:user_id, :list_id]`
++ A new task has default false value for 'completed' and 'trash' once created.
 
 ## `tags`
 | column name          | data type | details                        |
