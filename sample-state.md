@@ -1,18 +1,12 @@
 ```js
 {
   entities: {
-    users: {
+    user: {
       1: {
         id: 1,
         username: "big_cat",
         email: "user1@gmail.com",
         imgUrl: "https://pixabay.com/photo-3040797/"
-      },
-      2: {
-        id: 2,
-        username: "kitty",
-        email: "user2@gmail.com",
-        imgUrl: "https://pixabay.com/photo-2641211/"
       }
     }
     lists: {
