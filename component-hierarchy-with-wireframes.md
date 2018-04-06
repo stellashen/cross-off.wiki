@@ -19,8 +19,6 @@ Before sign in (splash page):
 
 ![dashboard](https://github.com/stellashen/cross-off/blob/master/wiki/wireframes/1.splash.png)
 
-**Note:** All other components are rendered inside of `MainPage` after sign in.
-
 ## Session
 + `SessionFormContainer` + `SessionForm`
   + Route: `/#/signup` and `/#/signsin`
@@ -38,6 +36,7 @@ Before sign in (splash page):
   + Components:
     + `UserProfileContainer` + `UserProfile`
     + `ListContainer` + `List`
+    + `SearchBar`
 
 ### List Show
 The current list is the list selected from the sidebar.
