@@ -78,6 +78,7 @@
   session: {
     currentUser: {
       id: 1,
+      username: "big_cat",
       email: "user1@gmail.com",
       imgUrl: "https://pixabay.com/en/lion-predator-dangerous-mane-cat-3040797/"
     }
