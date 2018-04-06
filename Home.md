@@ -2,7 +2,7 @@ Welcome to the CrossOff wiki!
 
 # CrossOff Proposal
 
-[CrossOff heroku]() (this link doesn't work yet)
+[CrossOff heroku](https://cross-off-app.herokuapp.com)
 
 
 + [Component Hierarchy with Wireframes](component-hierarchy-with-wireframes)
