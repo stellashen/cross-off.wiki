@@ -1,14 +1,6 @@
 ```js
 {
   entities: {
-    user: {
-      1: {
-        id: 1,
-        username: "big_cat",
-        email: "user1@gmail.com",
-        imgUrl: "https://pixabay.com/photo-3040797/"
-      }
-    }
     lists: {
       1: {
         id: 1,
@@ -73,7 +65,8 @@
     }
   },
   ui: {
-    loading: false
+    loading: false,
+    modal: 'listForm'
   },
   session: {
     currentUser: {
