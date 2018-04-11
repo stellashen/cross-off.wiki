@@ -7,9 +7,7 @@ CrossOff, a TickTick clone, is a full-stack web application that helps users cre
 - Adequate styling
 - Smooth, bug-free navigation
 - Seeded with info to demonstrate this feature
-### 2. A production README (0.5 day)
-### 3. Hosting on Heroku (0.5 day)
-### 4. Lists (1 day)
+### 2. Lists (1 day)
 - Users can add a new list
 - Users' custom lists will be added to the sidebar
 - Users can rename or remove a list
@@ -17,7 +15,7 @@ CrossOff, a TickTick clone, is a full-stack web application that helps users cre
 - Adequate styling
 - Smooth, bug-free navigation
 - Seeded with info to demonstrate this feature
-### 5. Tasks (3 days)
+### 3. Tasks (3 days)
 - Users can add a new task
 - Each task has a checkbox before its title
 - Users can set due dates and save the task to a list
@@ -28,18 +26,20 @@ CrossOff, a TickTick clone, is a full-stack web application that helps users cre
 - Adequate styling
 - Smooth, bug-free navigation
 - Seeded with info to demonstrate this feature
-### 6. Tags (1 day)
+### 4. Tags (1 day)
 - Users can add tags to a task
 - All tags are listed by clicking "tags" on the sidebar (only show tags for uncompleted tasks)
 - On the sidebar, users can click a tag to view all the tasks with this tag
 - Adequate styling
 - Smooth, bug-free navigation
 - Seeded with info to demonstrate this feature
-### 7. Search (1 day)
+### 5. Search (1 day)
 - Users can search tasks with keywords
 - Adequate styling
 - Smooth, bug-free navigation
 - Seeded with info to demonstrate this feature
+### 6. A production README (0.5 day)
+### 7. Hosting on Heroku (0.5 day)
 
 ## Bonus
 ### 8. Responsive design
