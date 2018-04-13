@@ -9,46 +9,50 @@
       },
     },
     tasks: {
-      1: {
-        id: 1,
-        title: "Finish proposal",
-        description: null,
-        dueDate: null,
-        completed: false,
-        trash: false,
-        userId: 1,
-        listId: 1,
+      todos: {
+        1: {
+          id: 1,
+          title: "Finish proposal",
+          description: null,
+          dueDate: null,
+          completed: false,
+          trash: false,
+          userId: 1,
+          listId: 1,
         },
-      2: {
-        id: 2,
-        title: "Review a06",
-        description: null,
-        dueDate: null,
-        completed: false,
-        trash: false,
-        userId: 1,
-        listId: 1,
+        2: {
+          id: 2,
+          title: "Review a06",
+          description: null,
+          dueDate: null,
+          completed: false,
+          trash: false,
+          userId: 1,
+          listId: 1,
         },
-      3: {
-        id: 3,
-        title: "Laundry",
-        description: null,
-        dueDate: null,
-        completed: true,
-        trash: true,
-        userId: 1,
-        listId: 3,
+      },
+      completed: {
+        3: {
+          id: 3,
+          title: "Laundry",
+          description: null,
+          dueDate: null,
+          completed: true,
+          trash: true,
+          userId: 1,
+          listId: 3,
         },
-      4: {
-        id: 4,
-        title: "haircut",
-        description: null,
-        dueDate: null,
-        completed: false,
-        trash: true,
-        userId: 1,
-        listId: 3,
+        4: {
+          id: 4,
+          title: "haircut",
+          description: null,
+          dueDate: null,
+          completed: false,
+          trash: true,
+          userId: 1,
+          listId: 3,
         },
+      }
     },
     tags: {
       1: {
@@ -56,7 +60,7 @@
         name: "app",
       }
     },
-    add_tags: {
+    taggings: {
       1: {
         id: 1,
         task_id: 1,
@@ -66,7 +70,7 @@
   },
   ui: {
     loading: false,
-    modal: 'listForm'
+    modal: 'listForm',
   },
   session: {
     currentUser: {
@@ -78,7 +82,7 @@
   },
   errors: {
     session: ["Incorrect username/password"],
-    listForm: ["List name cannot be blank"],
+    lists: ["List name cannot be blank"],
   }
 }
 
