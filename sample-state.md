@@ -7,6 +7,11 @@
         name: "Homework",
         userId: 1,
       },
+      2: {
+        id: 2,
+        name: "Shopping",
+        userId: 1,
+      }
     },
     tasks: {
       todos: {
@@ -24,7 +29,7 @@
           id: 2,
           title: "Review a06",
           description: null,
-          dueDate: null,
+          dueDate: "2018-04-03T00:00:00.000Z"
           completed: false,
           trash: false,
           userId: 1,
@@ -85,6 +90,7 @@
   errors: {
     session: ["Incorrect username/password"],
     lists: ["List name cannot be blank"],
+    tasks: [],
   }
 }
 
