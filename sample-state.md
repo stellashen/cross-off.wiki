@@ -71,6 +71,8 @@
   ui: {
     loading: false,
     modal: 'listForm',
+    listId: 1,
+    taskId: 2,
   },
   session: {
     currentUser: {
